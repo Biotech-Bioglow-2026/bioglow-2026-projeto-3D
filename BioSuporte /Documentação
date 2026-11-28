@@ -1,41 +1,47 @@
-#  Materiais Utilizados
+# Materiais Utilizados
 
-Para a construção do **BioSuporte**, foram utilizados materiais selecionados buscando resistência, funcionalidade e uma abordagem mais sustentável.
-
----
-
-##  Filamento Ecológico
-
-Foi utilizado **filamento ecológico para impressão 3D** na fabricação das peças do protótipo. A escolha desse material está relacionada à proposta do projeto de utilizar tecnologias de fabricação que possam contribuir para uma abordagem mais consciente em relação ao meio ambiente.
-
-O filamento foi utilizado na produção das peças estruturais do BioSuporte, permitindo a criação de componentes personalizados diretamente a partir do modelo 3D.
+Na construção do **BioSuporte**, escolhemos os materiais com base em três critérios principais: **funcionalidade** para o uso proposto, **resistência mecânica** durante os testes e **responsabilidade ambiental**, alinhada à temporada **FIRST LEGO League — BioGlow 2026**.
 
 ---
 
-##  Impressão 3D
+## Filamento Ecológico para Impressão 3D
 
-As peças foram produzidas por meio de **impressão 3D**, utilizando o modelo desenvolvido digitalmente. Esse processo possibilitou testar o formato, realizar ajustes e produzir componentes de acordo com as necessidades do projeto.
+Utilizamos **filamento ecológico (como PLA de fonte renovável / material sustentável)** na fabricação das peças estruturais e de encaixe do protótipo.
 
----
-
-##  Elementos de Fixação
-
-Também foram utilizados elementos de fixação para unir e manter as diferentes partes do BioSuporte em sua posição, proporcionando maior estabilidade à estrutura.
+A escolha priorizou uma alternativa de menor impacto ambiental em comparação a plásticos convencionais, mantendo boa precisão dimensional e facilidade de moldagem para a geometria do projeto.
 
 ---
 
-## Estrutura do Projeto
+## Processo de Impressão 3D e Prototipagem
 
-Os materiais foram combinados de acordo com a função de cada componente, buscando uma estrutura funcional, resistente e adequada aos testes realizados pela equipe.
+A fabricação aditiva por **impressão 3D** permitiu transformar rapidamente o modelo digital em peças físicas, testar encaixes e ajustar medidas entre um ciclo de teste e outro.
 
----
-
-## Sustentabilidade
-
-A escolha de materiais e a utilização da impressão 3D fazem parte da preocupação da equipe em desenvolver uma solução que una **tecnologia, inovação e responsabilidade ambiental**, princípios relacionados à proposta da temporada **FIRST LEGO League — BioGlow 2026**.
+Esse fluxo facilitou a correção de falhas de encaixe, o reforço de áreas críticas e a adaptação do suporte às necessidades reais do protótipo.
 
 ---
 
-###  Biotech — BioGlow 2026
+## Elementos de Fixação e Montagem
 
-**Tecnologia, inovação e natureza trabalhando juntas.**
+Para unir os componentes com segurança e manter a estabilidade estrutural, combinamos as peças impressas com **elementos de fixação** adequados a cada ponto de esforço, como parafusos, porcas, pinos ou travas.
+
+Essa divisão entre estrutura e fixação tornou a montagem mais firme e facilitou a manutenção ou a troca de partes danificadas sem descartar o conjunto inteiro.
+
+---
+
+## Integração Estrutural e Sustentabilidade
+
+Cada material foi alocado conforme sua função: peças leves ou com formato personalizado ficaram a cargo da impressão 3D com filamento ecológico, enquanto os pontos de maior tensão mecânica receberam reforço e fixação dedicada.
+
+Durante os testes da equipe, essa combinação garantiu estabilidade e praticidade nos ajustes.
+
+---
+
+## Compromisso com a Sustentabilidade
+
+Na temporada **BioGlow 2026**, essa escolha reforça o compromisso da equipe em unir **biotecnologia, inovação e sustentabilidade**, mostrando que soluções tecnológicas podem ser desenvolvidas com atenção ao ciclo de vida dos materiais e ao impacto ambiental.
+
+---
+
+### Biotech — BioGlow 2026
+
+**Tecnologia, inovação e sustentabilidade a serviço da natureza.**
